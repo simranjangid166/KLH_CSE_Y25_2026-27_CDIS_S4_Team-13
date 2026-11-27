@@ -3,6 +3,13 @@
 A web-based document workflow application where users submit documents, authorized reviewers verify them, and administrators track approval or rejection status. It is designed for deployment on AWS using Docker on EC2 with Auto Scaling and load balancing.
 
 > College project, AWS Cloud Computing.
+> Academic Project Details
+
+Project Title: Cloud-Based Document Verification and Approval Workflow System
+
+Project Domain: Cloud Computing
+
+Guided By: Dr. V. Sireesha
 
 ## Team
 
